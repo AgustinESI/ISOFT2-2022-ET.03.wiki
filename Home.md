@@ -46,7 +46,7 @@ mayor nivel de generalidad posible, y sin caer en complicaciones excesivas, que 
 de los aspectos. No obstante, deben presentarse los ejercicios teóricos y de laboratorios por separado
 usando los mecanismos correspondientes y además solo una entrega por cada equipo en cada caso.
 
-## ET.02.02 Tercer Problema
+## ET.02.04 Tercer Problema
 
 Escribir y probar un método que permita determinar qué tipo de cuenta bancaria se le puede 
 ofrecer a un cliente joven potencial (el método aceptará un objeto de tipo cliente con tantos 
