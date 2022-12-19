@@ -1,5 +1,6 @@
 # Introducción
 En esta documentación se desarrollará la documentación necesaria para las pruebas del **TERCER** ejercicio teórico.
+Trabajo desarrollado por: `Laurentiu Zlatar` `Carlos Ordoño`
 
 
 # Enunciado
