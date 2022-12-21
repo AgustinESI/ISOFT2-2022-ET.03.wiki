@@ -10,3 +10,10 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 | -- | ------- | ----- | --------------------------------------------------------------------------------------------------- | ------- | --------- | ---------------- | ------------ | ---------- | ----- |
 | 1  | imports | \-    | Using the '.\*' form of import should be avoided - ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.exceptions.\*. | bajo    | 2         | Laurentiu Zlatar | 21/12/2022   | 21/12/2022 | [#1](https://github.com/AgustinESI/ISOFT2-2022-ET.03/issues/1)     |
 | 2  | naming  | \-    | Name must match pattern '^\[a-z\]\[a-zA-Z0-9\]\*$'.                                                 | bajo    | 3         | Laurentiu Zlatar | 21/12/2022   | 21/12/2022 | [#2](https://github.com/AgustinESI/ISOFT2-2022-ET.03/issues/2)     |
+
+# Mantenimiento Correctivo
+**Objetivo:** Localizar y eliminar defectos que potencialmente pueden causar fallos.
+
+| ID | Plugin   | Clase                                  | Error                                                                                                               | Impacto | Prioridad | Asignación    | Fecha inicio | Fecha fin  | Issue |
+| -- | -------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | --------- | ------------- | ------------ | ---------- | ----- |
+| 1  | FindBugs | ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.Main | Found reliance on default encoding in ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.Main.(): new java.util.Scanner(InputStream) | Alto    | 2         | Carlos Ordoño | 21/12/2022   | 21/12/2022 | #4    |
