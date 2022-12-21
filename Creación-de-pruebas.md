@@ -1,4 +1,5 @@
-# Código de casos de prueba
+#Creación de pruebas
+## Código de casos de prueba
 Siguiendo la teoría de cobertura de código MC/DC hemos creado 12 casos de pruebas, todos ellos en la clase [ClienteTest](https://github.com/AgustinESI/ISOFT2-2022-ET.03/blob/main/src/test/java/ISOFT2_2022_ET/ISOFT2_2022_ET/ClienteTest.java).
 
 Todos ellos siguen dos formatos:
@@ -31,7 +32,7 @@ public void cdp3() {
 }
 ```
 
-# Pruebas 
+## Pruebas 
 
 Los resultados de las pruebas se pueden ver en los siguientes enlaces
 | Pre-Mantenimiento | Post-Mantenimiento |
