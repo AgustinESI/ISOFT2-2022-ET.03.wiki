@@ -33,4 +33,8 @@ public void cdp3() {
 
 # Pruebas 
 
-Los resultados de las pruebas se pueden ver en el siguiente [enlace](https://laurentiuzlt.github.io/)
+Los resultados de las pruebas se pueden ver en los siguientes enlaces
+| Pre-Mantenimiento | Post-Mantenimiento |
+| ----------------- | ------------------ |
+| [enlace 1](https://laurentiuzlt.github.io/)                 | 2                  |
+ 
