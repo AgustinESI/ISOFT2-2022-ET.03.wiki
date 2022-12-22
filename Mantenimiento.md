@@ -17,3 +17,10 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 | ID | Plugin   | Clase                                  | Error                                                                                                               | Impacto | Prioridad | Asignación    | Fecha inicio | Fecha fin  | Issue |
 | -- | -------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------- | --------- | ------------- | ------------ | ---------- | ----- |
 | 1  | FindBugs | ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.Main | Found reliance on default encoding in ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.Main.(): new java.util.Scanner(InputStream) | Alto    | 2         | Carlos Ordoño | 21/12/2022   | 21/12/2022 | #4    |
+
+## Mantenimiento Adaptativo
+**Objetivo:** Adaptarse a cambios en el entorno de trabajo
+
+| ID | Plugin | Clase   | Error                                                           | Impacto | Prioridad | Asignación    | Fecha inicio | Fecha fin  | Issue |
+| -- | ------ | ------- | --------------------------------------------------------------- | ------- | --------- | ------------- | ------------ | ---------- | ----- |
+| 1  | Maven  | pom.xml | Actualizar la versión de Junit por una vulenrabilidad existente | Alto    | 4         | Carlos Ordoño | 21/12/2022   | 21/12/2022 | #3    |
