@@ -24,3 +24,9 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 | ID | Plugin | Clase   | Error                                                           | Impacto | Prioridad | Asignación    | Fecha inicio | Fecha fin  | Issue |
 | -- | ------ | ------- | --------------------------------------------------------------- | ------- | --------- | ------------- | ------------ | ---------- | ----- |
 | 1  | Maven  | pom.xml | Actualizar la versión de Junit por una [vulnerabilidad](https://nvd.nist.gov/vuln/detail/cve-2020-15250) existente | Alto    | 4         | Carlos Ordoño | 21/12/2022   | 21/12/2022 | #3    |
+
+## Informe de Ejecución
+Creada la rama [mantenimiento](https://github.com/AgustinESI/ISOFT2-2022-ET.03/tree/mantenimiento). Hemos pensado que no era necesario crear nuevas subramas para cada problema encontrado, ya que mediante las issues que hemos creado para cada problema, y asignando cada problema a un desarrollador, ha sido suficiente. Tras la realización de cambios hemos realizado un [Pull Request](https://github.com/AgustinESI/ISOFT2-2022-ET.03/pull/5). Después, hemos ejecutado otra vez el comando mvn site:site, obteniendo el siguiente [resultado](https://caarlos0311.github.io/).
+| Pre-Mantenimiento | Post-Mantenimiento |
+| ----------------- | ------------------ |
+| [enlace 1](https://laurentiuzlt.github.io/)                 | [enlace 2](https://caarlos0311.github.io/)              |
